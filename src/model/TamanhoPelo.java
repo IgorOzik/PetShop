@@ -1,4 +1,5 @@
 package model;
 
-public class TamanhoPelo {
+public enum TamanhoPelo {
+    CURTO, MEDIO, LONGO
 }
